@@ -50,7 +50,7 @@ This project leverages **OpenCV**, **dlib**, and **Streamlit** to monitor a driv
 
 1. **Clone the Repository**
    ```bash
-   git clone https://github.com/Pranavkale11/AI-Drowsiness-Monitor.git
+   git clone https://github.com/vinita0101/AI-Drowsiness-Monitor.git
    cd AI-Drowsiness-Monitor
    ```
 
@@ -114,8 +114,8 @@ This project leverages **OpenCV**, **dlib**, and **Streamlit** to monitor a driv
 
 ## 👨‍💻 **Author**
 
-**Pranav Kale**
-🔗 [GitHub](https://github.com/Pranavkale11)
+**Vinita Sharma**
+🔗 [GitHub](https://github.com/vinita0101)
 
 ---
 
@@ -123,7 +123,7 @@ This project leverages **OpenCV**, **dlib**, and **Streamlit** to monitor a driv
 
 If you found this project useful, consider:
 - **⭐ Star the repository** on GitHub.
-- **🐛 Report issues** or suggest improvements via [GitHub Issues](https://github.com/Pranavkale11/AI-Drowsiness-Monitor/issues).
+- **🐛 Report issues** or suggest improvements via [GitHub Issues](https://github.com/vinita0101/AI-Drowsiness-Monitor/issues).
 - **🤝 Contribute** by submitting a pull request!
 
 ---
